@@ -1,0 +1,5 @@
+{
+  "name": "FitChef AI - Smart Fridge Menu",
+  "description": "A smart fitness menu generator that suggests healthy recipes based on your available ingredients and preferred cuisine, complete with AI-generated dish visualizations.",
+  "requestFramePermissions": []
+}
